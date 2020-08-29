@@ -3,6 +3,14 @@
 ## Component: Intro
 * Styling, margin, padding
 * Created base, base-styles, base-props to simplify inheritance
-* Storybook stories with Knobs: https://storybook.responsive-kaysta.ch/?path=/story/design-system-04-components-content-blocks--all
+* Storybook stories with Knobs: [click me](https://storybook.responsive-kaysta.ch/?path=/story/design-system-04-components-content-blocks--all)
 * New props
-> a
+> theme?: ThemeType;
+> paddingTop?: boolean;
+> paddingBottom?: boolean;
+> marginTop?: boolean;
+> marginBottom?: boolean;
+> centerContent?: boolean;
+> containerContent?: boolean;
+> elementId?: string;
+> cssStyle?: string;
