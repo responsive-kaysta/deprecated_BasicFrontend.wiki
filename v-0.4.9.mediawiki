@@ -1,9 +1,8 @@
 Release v 0.4.9 contains several minor improvements and bug fixes.
 
 Function [FormFieldValidation]
-
-    Fixed: typeOfNumberCheck
-    Fixed: FormFieldType.Number
+- Fixed: typeOfNumberCheck
+- Fixed: FormFieldType.Number
 
 
 Full size background image
@@ -19,4 +18,4 @@ New: add a full size background image new not via [Topbar] or [ContainerBody], a
 BG_IMAGE, of course, is a constant or var somewhere in your Application.
 
 [ScrollLink]
-    increased bottom margin
+- increased bottom margin
