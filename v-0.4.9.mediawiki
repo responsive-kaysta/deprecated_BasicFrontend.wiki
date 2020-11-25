@@ -1,0 +1,25 @@
+Release v 0.4.9 contains several minor improvements and bug fixes.
+Function [FormFieldValidation]
+
+    Fixed: typeOfNumberCheck
+    Fixed: FormFieldType.Number
+
+
+Full size background image
+
+New: add a full size background image new not via [Topbar] or [ContainerBody], attach it directly in your App.tsx with the following code.
+
+  if (typeof window !== "undefined" && BG_IMAGE) {
+    document.body.style.backgroundImage = `linear-gradient(to bottom, #0b3536 0%, rgba(125, 185, 232, 0)), url(${BG_IMAGE})`;
+    document.body.style.backgroundAttachment = "fixed";
+    document.body.style.backgroundSize = "cover";
+  }
+
+BG_IMAGE, of course, is a constant or var somewhere in your Application.
+
+ 
+[ScrollLink]
+
+    increased bottom margin
+
+ 
