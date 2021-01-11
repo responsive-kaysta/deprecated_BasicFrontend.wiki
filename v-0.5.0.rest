@@ -12,4 +12,3 @@ If set, it is required to set the argument on the [ScrollLink] too
 Component [TagCloud]
 
 Completely Removed!
-
